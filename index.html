@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio Muhammad Fadhli - Mahasiswa PTIK, lulusan RPL, dan aspiring software engineer." />
+  <meta name="theme-color" content="#121316" />
+  <title>Muhammad Fadhli | Aspiring Software Engineer</title>
+
+  <!-- Font opsional (butuh internet). Jika offline, otomatis memakai font sistem. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LOADING SCREEN -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <h1 class="loader-name">Muhammad Fadhli Portfolio</h1>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <p class="loader-pct" id="loaderPct">0%</p>
+  </div>
+</div>
+  <div class="progress" id="progress"></div>
+
+  <!-- HEADER / NAV -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="#home" class="logo">Fadhli<span>.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#beyond" class="nav-link">Beyond</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Halo, saya</p>
+          <h1 class="reveal">Muhammad Fadhli</h1>
+          <h2 class="role reveal">
+            <span id="typed"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc reveal">
+            Mahasiswa Pendidikan Teknik Informatika dan Komputer (PTIK) dan lulusan
+            Rekayasa Perangkat Lunak (RPL) yang gemar membangun aplikasi web yang rapi,
+            fungsional, dan bermanfaat.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">Lihat Projects</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+          <ul class="socials reveal">
+            <li><a href="https://github.com/archdukedhli" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://wa.me/6288220762112" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://instagram.com/archduke_dhli" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-photo reveal">
+          <div class="photo-frame">
+            <!-- Ganti dengan foto: <img src="foto.jpg" alt="Muhammad Fadhli" /> -->
+            <img src="foto.jpg" alt="Muhammad Fadhli" />
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll ke bawah"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">01 — About Me</p>
+          <h2>Tentang saya</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Saya Muhammad Fadhli, mahasiswa PTIK yang berlatar belakang Rekayasa
+              Perangkat Lunak. Saya tertarik pada pengembangan web, logika pemrograman,
+              dan bagaimana teknologi dapat dipakai untuk menyelesaikan masalah nyata.
+            </p>
+            <p>
+              Latar belakang pendidikan membuat saya terbiasa menjelaskan konsep teknis
+              dengan sederhana, sementara pengalaman RPL membentuk kebiasaan menulis
+              kode yang terstruktur. Tujuan saya adalah menjadi software engineer yang
+              terus belajar dan berkontribusi dalam tim.
+            </p>
+            <p>
+              Di luar layar, saya menjaga fokus dan energi lewat olahraga dan
+              petualangan outdoor.
+            </p>
+          </div>
+
+          <div class="stats reveal">
+            <div class="stat"><strong data-count="3">0</strong><span>Project dibuat</span></div>
+            <div class="stat"><strong data-count="5">0</strong><span>Teknologi dikuasai</span></div>
+            <div class="stat"><strong data-count="3">0</strong><span>Tahun belajar coding</span></div>
+            <div class="stat"><strong data-count="100">0</strong><span>% semangat belajar</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">02 — Skills</p>
+          <h2>Keahlian &amp; tools</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card reveal">
+            <h3>Frontend</h3>
+            <div class="skill" data-level="85"><div class="skill-top"><span>HTML5</span><em>85%</em></div><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="80"><div class="skill-top"><span>CSS3</span><em>80%</em></div><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="70"><div class="skill-top"><span>JavaScript</span><em>70%</em></div><div class="bar"><i></i></div></div>
+          </article>
+
+          <article class="card reveal">
+            <h3>Backend &amp; Database</h3>
+            <div class="skill" data-level="65"><div class="skill-top"><span>PHP</span><em>65%</em></div><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="70"><div class="skill-top"><span>MySQL</span><em>70%</em></div><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="55"><div class="skill-top"><span>REST API</span><em>55%</em></div><div class="bar"><i></i></div></div>
+          </article>
+
+          <article class="card reveal">
+            <h3>Tools &amp; Workflow</h3>
+            <div class="tags">
+              <span>Git</span><span>GitHub</span><span>VS Code</span><span>Acode</span>
+              <span>Figma</span><span>Postman</span><span>Linux CLI</span>
+            </div>
+            <h3 class="mt">Soft Skills</h3>
+            <div class="tags">
+              <span>Problem Solving</span><span>Teamwork</span><span>Komunikasi</span><span>Adaptasi Cepat</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">03 — Projects</p>
+          <h2>Project pilihan</h2>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter project">
+          <button class="filter active" data-filter="all">Semua</button>
+          <button class="filter" data-filter="web">Web</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="education">Education</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project reveal" data-category="web">
+            <div class="thumb">&lt;/&gt;</div>
+            <div class="project-body">
+              <h3>Personal Portfolio</h3>
+              <p>Website portfolio dark minimalis dengan HTML, CSS, dan JavaScript murni.</p>
+              <div class="tags small"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="backend">
+            <div class="thumb">DB</div>
+            <div class="project-body">
+              <h3>Sistem Informasi Akademik</h3>
+              <p>Aplikasi CRUD data siswa, nilai, dan jadwal dengan autentikasi pengguna.</p>
+              <div class="tags small"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/sia" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="education">
+            <div class="thumb">Q?</div>
+            <div class="project-body">
+              <h3>Quiz Belajar Informatika</h3>
+              <p>Kuis interaktif untuk latihan dasar komputer dan logika pemrograman.</p>
+              <div class="tags small"><span>JavaScript</span><span>UI/UX</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/quiz" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="web">
+            <div class="thumb">TD</div>
+            <div class="project-body">
+              <h3>Todo &amp; Habit Tracker</h3>
+              <p>Pelacak tugas dan kebiasaan harian dengan penyimpanan lokal di browser.</p>
+              <div class="tags small"><span>JavaScript</span><span>LocalStorage</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/habit" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="backend">
+            <div class="thumb">API</div>
+            <div class="project-body">
+              <h3>REST API Sederhana</h3>
+              <p>API untuk manajemen data produk lengkap dengan dokumentasi endpoint.</p>
+              <div class="tags small"><span>PHP</span><span>REST</span><span>JSON</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/rest-api" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="education">
+            <div class="thumb">ED</div>
+            <div class="project-body">
+              <h3>Media Pembelajaran Interaktif</h3>
+              <p>Media ajar berbasis web untuk materi jaringan komputer tingkat SMK.</p>
+              <div class="tags small"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="links">
+                <a href="#" data-placeholder>Live Demo</a>
+                <a href="https://github.com/username/media-ajar" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">04 — Education</p>
+          <h2>Pendidikan</h2>
+        </header>
+
+        <div class="timeline">
+          <div class="t-item reveal">
+            <span class="t-dot"></span>
+            <div class="card">
+              <p class="t-date">2030 — Sekarang</p>
+              <h3>S1 Pendidikan Teknik Informatika dan Komputer</h3>
+              <p class="t-place">Institut Prima Bangsa Cirebon</p>
+              <p>Mempelajari pemrograman, jaringan, basis data, dan pedagogi untuk menjadi pendidik sekaligus praktisi teknologi.</p>
+            </div>
+          </div>
+
+          <div class="t-item reveal">
+            <span class="t-dot"></span>
+            <div class="card">
+              <p class="t-date">2023 — 2026</p>
+              <h3>Rekayasa Perangkat Lunak (RPL)</h3>
+              <p class="t-place">SMK Muhammadiyah Kota Cirebon</p>
+              <p>Dasar pemrograman, desain basis data, pengembangan web, dan proyek aplikasi bersama tim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND CODING -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">05 — Beyond Coding</p>
+          <h2>Hidup seimbang di luar kode</h2>
+          <p class="section-sub">Aktivitas fisik membantu saya tetap fokus, disiplin, dan konsisten.</p>
+        </header>
+
+        <div class="beyond-grid">
+          <article class="b-card reveal"><div class="icon">🏋️</div><h3>Fitness</h3><p>Latihan beban rutin untuk membangun kekuatan dan disiplin.</p></article>
+          <article class="b-card reveal"><div class="icon">🪢</div><h3>Skipping</h3><p>Lompat tali untuk kardio, koordinasi, dan ketahanan.</p></article>
+          <article class="b-card reveal"><div class="icon">🏃</div><h3>Running</h3><p>Lari untuk stamina dan waktu berpikir yang jernih.</p></article>
+          <article class="b-card reveal"><div class="icon">🏊</div><h3>Swimming</h3><p>Berenang untuk olahraga seluruh tubuh yang menyegarkan.</p></article>
+          <article class="b-card reveal"><div class="icon">⛰️</div><h3>Hiking</h3><p>Mendaki gunung untuk menantang diri dan menikmati alam.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">06 — Contact</p>
+          <h2>Mari terhubung</h2>
+          <p class="section-sub">Terbuka untuk kolaborasi, magang, dan diskusi seputar teknologi.</p>
+        </header>
+
+      <div class="contact-info reveal">
+          <a class="c-item" href="mailto:muhammadfadhlikesunian@gmail.com?subject=Halo%20Fadhli">
+          <span>Email</span><strong>muhammadfadhlikesunian@gmail.com</strong>
+          </a>
+          <a class="c-item" href="https://github.com/archdukedhli" target="_blank" rel="noopener">
+          <span>GitHub</span><strong>github.com/archdukedhli</strong>
+          </a>
+          <a class="c-item" href="https://wa.me/6288220762112?text=Halo%20Fadhli%2C%20saya%20lihat%20portfolio%20kamu." target="_blank" rel="noopener">
+          <span>WhatsApp</span><strong>+62 882-2076-2112</strong>
+          </a>
+          <a class="c-item" href="https://instagram.com/archduke_dhli" target="_blank" rel="noopener">
+          <span>Instagram</span><strong>@archduke_dhli</strong>
+          </a>
+      </div>
+
+          <form class="form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Nama</label>
+              <input type="text" id="name" name="name" placeholder="Nama lengkap" required />
+              <small class="error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="kamu@email.com" required />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu..." required></textarea>
+              <small class="error" data-for="message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Muhammad Fadhli. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="to-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- RADIAL MENU (mobile) -->
+<div class="radial-overlay" id="radialOverlay"></div>
+<nav class="radial" id="radial" aria-label="Menu cepat">
+  <a href="#home"      style="--a:180deg; --i:0" title="Home"      aria-label="Home">🏠</a>
+  <a href="#about"     style="--a:195deg; --i:1" title="About"     aria-label="About">👤</a>
+  <a href="#skills"    style="--a:210deg; --i:2" title="Skills"    aria-label="Skills">⚡</a>
+  <a href="#projects"  style="--a:225deg; --i:3" title="Projects"  aria-label="Projects">💼</a>
+  <a href="#education" style="--a:240deg; --i:4" title="Education" aria-label="Education">🎓</a>
+  <a href="#beyond"    style="--a:255deg; --i:5" title="Beyond"    aria-label="Beyond Coding">🏃</a>
+  <a href="#contact"   style="--a:270deg; --i:6" title="Contact"   aria-label="Contact">✉️</a>
+  <button class="radial-btn" id="radialBtn" aria-label="Buka menu" aria-expanded="false">
+    <span class="garis"></span><span class="garis"></span><span class="garis"></span>
+  </button>
+</nav>
+  
+  <button class="fab" id="toTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
